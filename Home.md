@@ -99,7 +99,7 @@ Design a machine for folding clothes with good rate of cloth folding, power back
 3.It should be able to fold more than 4 clothes in 30 minutes.
 
 ### 1.3 Problem definitionversion1.2
-Design a machine for folding clothes with good rate of cloth folding, power backup, control  remotely  and should be portable by using wheels. The cost of the machine shouldn’t exceed more than Rs.5000, weight should not be more than 2kg and be able to fold more than 4 clothes in 30 minutes.
+Design a machine for folding clothes with, power backup, control  remotely  and should be portable by using wheels. The cost of the machine shouldn’t exceed more than Rs.5000, weight should not be more than 2kg and be able to fold more than 4 clothes in 30 minutes.
 
 ### Establish functions
 1.It should be able to fold clothes.
@@ -108,8 +108,8 @@ Design a machine for folding clothes with good rate of cloth folding, power back
 
 3.It should be able to acknowledge the user once the process is completed.	
 
- ### Problem definitionversion1.3
- Design a machine for folding clothes with good rate of cloth folding, power backup, control remotely and should be portable by wheels. That  provide the feature of sensing and determination of   clothes based on its type as well as must display the number of cloths folded along with acknowledgment  function. Weight of the machine should not exceed 2Kg, cost shouldn’t exceed Rs.5000 and must be able to fold 4 clothes in 30 minutes.
+ ### Problem definition version1.3
+ Design a machine for folding clothes with good power backup, control remotely and should be portable by wheels. That  provide the feature of sensing and display the number of cloths folded along with acknowledgment  function. Weight of the machine should not exceed 2Kg, cost shouldn’t exceed Rs.5000 and must be able to fold 4 clothes in 30 minutes.
 
 
 
