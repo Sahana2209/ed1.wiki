@@ -104,7 +104,7 @@ Design a machine for folding clothes with, power backup, control  remotely  and 
 ### Establish functions
 1.It should be able to fold clothes.
 
-2.it should have the feature of displaying the number of clothes folded.
+2.It should have the feature of displaying the number of clothes folded.
 
 3.It should be able to acknowledge the user once the process is completed.	
 
