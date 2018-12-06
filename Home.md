@@ -15,31 +15,33 @@
 
 |sr.no|Questions such as|	This question helps the designer to|
 |----|----|----|
-|1.|How  many clothes do you want the machine to fold at one go?|Establish client's objectives|	
-|2.|Do you want the machine to be controlled automatically?||
-|3.|Do you want the machine to have power backup facility?||
-|4.|What is the weight of the machine can be?|Identify constraints	
-|5.|What space are you willing to provide for the machine?||
-|6.|Do you want the same machine to fold all kinds of clothes?||
-|7.|What is the maximum  load that the machine can take?||
-|8.|What should be the cost of the machine?||
-|9.|Do you want the machine to display the number of the clothes folded?|Establish functions
-|10.|Do you want the machine to count the number of clothes folded?|
+|1.|How  many clothes do you want the machine to fold at one go?|Establish client's objectives|
+|2.|Do you want the machine to be portable||	
+|3.|Do you want the machine to be controlled automatically?||
+|4.|Do you want the machine to have power backup facility?||
+|5.|What is the weight of the machine can be?|Identify constraints	
+|6.|What space are you willing to provide for the machine?||
+|7.|Do you want the same machine to fold all kinds of clothes?||
+|8.|What is the maximum  load that the machine can take?||
+|9.|What should be the cost of the machine?||
+|10.|Do you want the machine to display the number of the clothes folded?|Establish functions
+|11.|Do you want the machine to count the number of clothes folded?|
 
 
 
 |sr.no|Answers such as|	This question helps the designer to|
 |---|---|---|
-|1.|Four clothes  in 30 minutes should be folded.|	
-|2.|Yes, we want it to be controlled automatically|	
-|3.|No, we don't  need  power back up.|	
-|4.|Not more than 5kg|	
-|5.| We are willing to provide space of 2*3 Sq.ft|	
-|6.|No, the machine can only fold T-shirts|	
-|7.|The maximum load machine can take is 400 grams|	
-|8.|Rs. 5000 is the cost of our machine|	
-|9.|No, I  don't want the machine to display the number of clothes folded.|			
-|10.|No, I don't  want the machine to count the number of clothes folded.| 	
+|1.|Four clothes  in 30 minutes should be folded.|
+|2.|Yes, We want the machine to be portable.|	
+|3.|Yes, we want it to be controlled automatically|	
+|4.|No, we don't  need  power back up.|	
+|5.|Not more than 5kg|	
+|6.| We are willing to provide space of 2*3 Sq.ft|	
+|7.|No, the machine can only fold T-shirts|	
+|8.|The maximum load machine can take is 400 grams|	
+|9.|Rs. 5000 is the cost of our machine|	
+|10.|No, I  don't want the machine to display the number of clothes folded.|			
+|11.|No, I don't  want the machine to count the number of clothes folded.| 	
 
 Obtain the information through basic survey and customer interaction and arrive at requirements
 Observation and from Lit.Survey	Requirements
@@ -52,18 +54,17 @@ Observation and from Lit.Survey	Requirements
 ## Step 1:Prepare a list of design objectives
 |Sl.No|	Objectives|
 |---|---|
-|01|Portable with wheels|
+|01|Portable|
 |02|Rate of folding clothes(4 in 30 minutes)|
-|03|Additional features like dewrinkling and dusting|
-|04|Control remotely|
-|05|Power backup|
+|03|Control automatically|
+
 
 # 1.2 Prioritize the identified design objectives
 ## Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
 
 | Objectives|  Control remotely|  Portable|  Power back up|  Rate of cloth folding| Score|
 |---|---|---|---|---|---|
-|Control remotely     |  ***	         |    1   |      0      |  0	                |    1  |
+|Control automatically    |  ***	         |    1   |      0      |  0	                |    1  |
 |Portable	      | 0	         |    *** |      0      |  0	                |    0  |
 |Power backup	      | 1	         |     1  |    ***      |  0	                |    2  |
 |Rate of cloth folding|	1	         |     1  |      1      |  ***	                |    3  |
@@ -71,29 +72,27 @@ Observation and from Lit.Survey	Requirements
 ### Rank the objectives in order of decreasing value of importance and the list is  
 1.Rate of cloth folding(4 in 30 minutes)
 
-2.Power backup
+2.Control automatically
 
-3.Control remotely
-
-4.Portable by wheels
+3.Portable 
 
 # Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows
 
 ### Problem definition version1.1
 
-Design a machine for folding clothes with good rate of cloth folding, power backup, control remotely   and should be portable by  using  wheels.
+Design a machine for folding clothes with good rate of cloth folding, control automatically  and should be portable.
 
 
 ### 1.3Identify constraints
 
 1.The cost of the machine should not exceed more than Rs.5000.
 
-2.The weight of machine shouldn’t exceed 2kg.
+2.The weight of machine shouldn’t exceed 5kg.
 
-3.It should be able to fold more than 4 clothes in 30 minutes.
+3.It should be able to fold  4 clothes in 30 minutes.
 
 ### 1.3 Problem definitionversion1.2
-Design a machine for folding clothes with, power backup, control  remotely  and should be portable by using wheels. The cost of the machine shouldn’t exceed more than Rs.5000, weight should not be more than 2kg and be able to fold more than 4 clothes in 30 minutes.
+Design a machine for folding clothes, control automatically and should be portable. The cost of the machine shouldn’t exceed more than Rs.5000, weight should not be more than 2kg and be able to fold more than 4 clothes in 30 minutes.
 
 ### Establish functions
 1.It should be able to fold clothes.
@@ -103,7 +102,7 @@ Design a machine for folding clothes with, power backup, control  remotely  and 
 3.It should be able to acknowledge the user once the process is completed.	
 
  ### Problem definition version1.3
- Design a machine for folding clothes with good power backup, control remotely and should be portable by wheels. That  provide the feature of sensing and display the number of cloths folded along with acknowledgment  function. Weight of the machine should not exceed 2Kg, cost shouldn’t exceed Rs.5000 and must be able to fold 4 clothes in 30 minutes.
+ Design a machine for folding clothes which can be controlled remotely and should be portable. Weight of the machine should not exceed 2Kg, cost shouldn’t exceed Rs.5000 and must be able to fold 4 clothes in 30 minutes.
 
 
 
