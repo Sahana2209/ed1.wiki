@@ -15,37 +15,31 @@
 
 |sr.no|Questions such as|	This question helps the designer to|
 |----|----|----|
-|1.|Do you want the machine to be a movable one?||
-|2.|How  many clothes do you want the machine to fold at one go?|Establish client's objectives|	
-|3.|Do you want other features like dewrinkling  to be added?||
-|4.|Do you want the machine to be controlled remotely?||
-|5.|Do you want the machine to have power backup facility?||
-|6.|What is the weight of the machine can be?|Identify constraints	
-|7.|What space are you willing to provide for the machine?||
-|8.|Do you want the same machine to fold all kinds of clothes?||
-|9.|What is the maximum  load that the machine can take?||
-|10.|What should be the cost of the machine?||
-|11.|Do you want the machine to display the number of the clothes folded?|Establish functions
-|12.|Do you want your machine to acknowledge your user once it completes?||
-|13.|Do you want the machine to count the number of clothes folded?|
+|1.|How  many clothes do you want the machine to fold at one go?|Establish client's objectives|	
+|2.|Do you want the machine to be controlled automatically?||
+|3.|Do you want the machine to have power backup facility?||
+|4.|What is the weight of the machine can be?|Identify constraints	
+|5.|What space are you willing to provide for the machine?||
+|6.|Do you want the same machine to fold all kinds of clothes?||
+|7.|What is the maximum  load that the machine can take?||
+|8.|What should be the cost of the machine?||
+|9.|Do you want the machine to display the number of the clothes folded?|Establish functions
+|10.|Do you want the machine to count the number of clothes folded?|
 
 
 
 |sr.no|Answers such as|	This question helps the designer to|
 |---|---|---|
-|1.|Portable with wheels||
-|2.|Four clothes  in 30 minutes should be folded.|
-|3.|Yes, features like  dewrinkling is  needed.|	
-|4.|Yes, we want it to be controlled remotely|	
-|5.|Yes, we need  power back up.|	
-|6.|Not more than 2kg|	
-|7.| We are willing to provide space of 2*3 Sq.ft|	
-|8.|No, the machine can only fold towels and  kurtas|	
-|9.|The maximum load machine can take is 400 grams|	
-|10.|Rs. 5000 is the cost of our machine|	
-|11.|Yes, I want the machine to display the number of clothes folded.|	
-|12.|Yes, I want the machine to acknowledge once it completes.|		
-|13.|Yes, I want the machine to count the number of clothes folded.| 	
+|1.|Four clothes  in 30 minutes should be folded.|	
+|2.|Yes, we want it to be controlled automatically|	
+|3.|No, we don't  need  power back up.|	
+|4.|Not more than 5kg|	
+|5.| We are willing to provide space of 2*3 Sq.ft|	
+|6.|No, the machine can only fold T-shirts|	
+|7.|The maximum load machine can take is 400 grams|	
+|8.|Rs. 5000 is the cost of our machine|	
+|9.|No, I  don't want the machine to display the number of clothes folded.|			
+|10.|No, I don't  want the machine to count the number of clothes folded.| 	
 
 Obtain the information through basic survey and customer interaction and arrive at requirements
 Observation and from Lit.Survey	Requirements
